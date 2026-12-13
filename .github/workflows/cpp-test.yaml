@@ -17,12 +17,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
-        uses: actions/checkout@v2
+        uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2
       - name: Install dependencies
         run: sudo apt install -y cmake clang libclang-dev llvm llvm-dev
       - name: Cache gRPC
         id: cache-grpc
-        uses: actions/cache@v2
+        uses: actions/cache@8492260343ad570701412c2f464a5877dc76bace # v2
         with:
           path: ~/grpcinstall/v1_26_0
           key: ${{ runner.os }}-gRPC-v1_26_0-t0
