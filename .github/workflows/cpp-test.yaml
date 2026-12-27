@@ -22,7 +22,7 @@ jobs:
         run: sudo apt install -y cmake clang libclang-dev llvm llvm-dev
       - name: Cache gRPC
         id: cache-grpc
-        uses: actions/cache@v2
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
         with:
           path: ~/grpcinstall/v1_26_0
           key: ${{ runner.os }}-gRPC-v1_26_0-t0
